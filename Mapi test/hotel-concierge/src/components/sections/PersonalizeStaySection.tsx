@@ -306,13 +306,13 @@ function RequestModal({
                   WhatsApp
                 </a>
                 <a
-                  href="/brochure-massaggi.pdf"
+                  href="https://touring-menu.com/spa.html"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-full bg-[#F7F7F5] border border-[#EBEBEB] text-[#2C3E50] text-xs font-semibold hover:bg-[#EBEBEB] transition-colors"
                 >
                   <Download size={14} />
-                  Brochure
+                  Listino SPA
                 </a>
               </div>
             )}
@@ -453,7 +453,7 @@ function RequestModal({
                     type="text"
                     value={form.notes}
                     onChange={(e) => update('notes', e.target.value)}
-                    placeholder="Es. Rilassante, Hot Stone, Parziale…"
+                    placeholder="Es. Rilassante, Shiatsu, Schiena Parziale…"
                     className="w-full px-4 py-2.5 rounded-xl border border-[#EBEBEB] focus:border-[#2C3E50] bg-white text-sm outline-none transition-colors"
                   />
                 </div>
